@@ -2,8 +2,6 @@
 
 **Backend-focused Full-Stack Developer** building production-ready web applications that solve real-world problems with **clean architecture**. Currently exploring **AI agents**.
 
-**Portfolio:** https://piseykhen.dev
-
 ## Tech Stack
 
 **Backend (my focus):** ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
